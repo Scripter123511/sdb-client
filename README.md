@@ -1,3 +1,4 @@
+Credits: Vigo
 # sdb-client
 
 Python SDB-client voor Samsung Tizen TV's (poort `26101`).
