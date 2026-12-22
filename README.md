@@ -18,3 +18,15 @@ Of vanuit Python:
 from sdb_client import run_command
 print(run_command("<tv-ip>", "capability"))
 ```
+
+
+
+
+
+
+
+
+
+
+
+the guy who gave me the idea:D
