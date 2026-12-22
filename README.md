@@ -4,7 +4,7 @@ Python SDB-client voor Samsung Tizen TV's (poort `26101`).
 
 ## Installeren
 ```bash
-pip install "git+https://github.com<jouw-naam>/<jouw-repo>.git"
+pip install "git+https://https://github.com"
 ```
 
 ## Gebruik
